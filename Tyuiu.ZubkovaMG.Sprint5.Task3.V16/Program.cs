@@ -17,7 +17,7 @@ namespace Tyuiu.ZubkovaMG.Sprint5.Task3.V16
             Console.WriteLine("* Тема: Потоковый метод записи данных в бинарный файл                     *");
             Console.WriteLine("* Задание #3                                                              *");
             Console.WriteLine("* Вариант #16                                                             *");
-            Console.WriteLine("* Выполнила: Зубкова Мария Георгиевна | ИСПб-26-1                         *");
+            Console.WriteLine("* Выполнила: Зубкова Мария Геннадьевна | ИСПб-26-1                         *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
             Console.WriteLine("* Дано выражение вычислить его значение при x = 3, результат сохранить в  *");

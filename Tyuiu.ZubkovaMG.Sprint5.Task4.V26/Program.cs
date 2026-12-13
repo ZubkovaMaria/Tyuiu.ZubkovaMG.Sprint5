@@ -16,7 +16,7 @@ namespace Tyuiu.ZubkovaMG.Sprint5.Task4.V26
             Console.WriteLine("* Тема: Чтение данных из текстового файла                                 *");
             Console.WriteLine("* Задание #4                                                              *");
             Console.WriteLine("* Вариант #26                                                             *");
-            Console.WriteLine("* Выполнила: Зубкова Мария Георгиевна | ИСПб-26-1                         *");
+            Console.WriteLine("* Выполнила: Зубкова Мария Геннадьевна | ИСПб-26-1                         *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
             Console.WriteLine("* Дан файл InPutDataFileTask4V26.txt, в котором есть вещественное         *");
